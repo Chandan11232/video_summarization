@@ -1,0 +1,9 @@
+fastapi
+python-dotenv
+langchain-community
+langchain-core
+langchain-google-genai
+faiss-cpu
+youtube-transcript-api
+langchain-text-splitters
+uvicorn

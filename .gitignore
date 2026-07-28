@@ -1,0 +1,15 @@
+
+<<<<<<< HEAD
+# Ignore environment variables (KEEP API KEYS SAFE!)
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+myproject-env/
+venv/
+env/
+=======
+>>>>>>> 26771472e926a99c3c762a2ec39adb7c686182c2
